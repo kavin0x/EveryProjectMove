@@ -2,7 +2,7 @@
 
 **What was this abandoned repo supposed to become — and how close did they get?**
 
-Give it an abandoned GitHub repository. Collectors gather git history plus GitHub GraphQL. Completeness is a **computed** percentage, not a model guess. grok-4.6 writes the narrative card (X / Y / Z) around that number, then a coding agent can:
+Give it an abandoned GitHub repository. Collectors gather git history plus GitHub GraphQL. Completeness is a **computed** percentage, not a model guess. grok writes the narrative card (X / Y / Z) around that number, then a coding agent can:
 
 **Finish what the original author was trying to build.**
 
