@@ -1,0 +1,81 @@
+{
+  "data": {
+    "repository": {
+      "name": "abandoned-toy",
+      "description": "Hono Todo API — paused",
+      "isArchived": false,
+      "isDisabled": false,
+      "createdAt": "2023-01-02T12:00:00Z",
+      "pushedAt": "2024-01-15T12:00:00Z",
+      "issues": {
+        "pageInfo": { "hasNextPage": false, "endCursor": "Y3Vyc29yOnYyOpHOAAAA" },
+        "nodes": [
+          {
+            "number": 1,
+            "title": "Add OAuth login",
+            "body": "Need authorization-code OAuth before this can ship.",
+            "state": "OPEN",
+            "createdAt": "2023-06-01T00:00:00Z",
+            "closedAt": null,
+            "labels": { "nodes": [{ "name": "enhancement" }] },
+            "comments": {
+              "nodes": [
+                { "body": "I started a feat/oauth branch.", "author": { "login": "ada-example" } }
+              ]
+            }
+          },
+          {
+            "number": 2,
+            "title": "Looking for a maintainer",
+            "body": "Got a new job. Happy to transfer the repo.",
+            "state": "OPEN",
+            "createdAt": "2024-01-16T00:00:00Z",
+            "closedAt": null,
+            "labels": { "nodes": [{ "name": "help wanted" }] },
+            "comments": { "nodes": [] }
+          }
+        ]
+      },
+      "pullRequests": {
+        "pageInfo": { "hasNextPage": false, "endCursor": null },
+        "nodes": [
+          {
+            "number": 3,
+            "title": "Migrate HTTP layer to Hono",
+            "body": "Replace Express with Hono.",
+            "state": "MERGED",
+            "createdAt": "2023-03-01T00:00:00Z",
+            "closedAt": "2023-03-04T00:00:00Z",
+            "mergedAt": "2023-03-04T00:00:00Z",
+            "labels": { "nodes": [] },
+            "comments": { "nodes": [] }
+          }
+        ]
+      },
+      "discussions": {
+        "pageInfo": { "hasNextPage": false, "endCursor": null },
+        "nodes": [
+          {
+            "title": "Why Hono?",
+            "body": "Express was fine but we wanted a slimmer runtime.",
+            "createdAt": "2023-03-05T00:00:00Z",
+            "comments": { "nodes": [{ "body": "Edge deploy later." }] }
+          }
+        ]
+      },
+      "releases": {
+        "nodes": [
+          {
+            "name": "0.1.0",
+            "tagName": "v0.1.0",
+            "description": "Express todo CRUD",
+            "createdAt": "2023-02-01T00:00:00Z"
+          }
+        ]
+      },
+      "mentionableUsers": {
+        "nodes": [{ "login": "ada-example", "name": "Ada Example" }]
+      }
+    }
+  }
+}

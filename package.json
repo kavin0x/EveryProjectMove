@@ -1,0 +1,40 @@
+{
+  "name": "everyprojectmove",
+  "version": "1.0.0",
+  "description": "Reconstruct original intent from an abandoned GitHub repo, then finish what the author was building.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "everyprojectmove": "./src/cli.ts"
+  },
+  "scripts": {
+    "reconstruct": "bun src/cli.ts reconstruct",
+    "card": "bun src/cli.ts card",
+    "test": "bun test",
+    "fixture": "bun scripts/build-fixture.ts"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "files": [
+    "src",
+    "skills",
+    "prompts",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "github",
+    "abandoned",
+    "reconstruction",
+    "cli",
+    "grok"
+  ],
+  "dependencies": {
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "1.3.14"
+  }
+}

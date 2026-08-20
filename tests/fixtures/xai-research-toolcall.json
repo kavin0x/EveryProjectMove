@@ -1,0 +1,12 @@
+{
+  "id": "resp_research_1",
+  "status": "completed",
+  "output": [
+    {
+      "type": "function_call",
+      "call_id": "call_evidence_1",
+      "name": "query_evidence",
+      "arguments": "{\"path\":\"score.missingFeatureCandidates\"}"
+    }
+  ]
+}

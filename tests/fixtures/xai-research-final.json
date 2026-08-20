@@ -1,0 +1,17 @@
+{
+  "id": "resp_research_2",
+  "status": "completed",
+  "output_text": "{\"narrative\":\"Author paused after a new job (commit life language). README drifted from Express REST to Hono Todo API with planned OAuth. Z=OAuth from TODO auth module, open issue #1, unmerged feat/oauth. A community fork later patched a XSS advisory.\",\"externalRefs\":[{\"url\":\"https://example.com/paused\",\"title\":\"Author pause\",\"kind\":\"other\",\"quote\":\"pausing this for now\"},{\"url\":\"https://example.com/fork\",\"title\":\"Community fork\",\"kind\":\"other\",\"quote\":\"fixed XSS\"}],\"externalEvolutionEvents\":[{\"id\":\"research:fork:2025\",\"at\":\"2025-06-01T00:00:00Z\",\"year\":2025,\"kind\":\"fork\",\"label\":\"Community fork\",\"summary\":\"Community fork appears\",\"evidenceIds\":[\"https://example.com/fork\"],\"source\":\"research\"},{\"id\":\"research:security:2024\",\"at\":\"2024-11-01T00:00:00Z\",\"year\":2024,\"kind\":\"security\",\"label\":\"Security vulnerability discovered\",\"summary\":\"XSS advisory\",\"evidenceIds\":[\"https://example.com/cve\"],\"source\":\"research\"},{\"id\":\"research:rewrite:fake\",\"at\":\"2023-01-01T00:00:00Z\",\"year\":2023,\"kind\":\"rewrite\",\"label\":\"Invented rewrite\",\"summary\":\"should be dropped\",\"evidenceIds\":[\"https://example.com/nope\"],\"source\":\"research\"}]}",
+  "output": [
+    {
+      "type": "message",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\"narrative\":\"Author paused after a new job (commit life language). README drifted from Express REST to Hono Todo API with planned OAuth. Z=OAuth from TODO auth module, open issue #1, unmerged feat/oauth. A community fork later patched a XSS advisory.\",\"externalRefs\":[{\"url\":\"https://example.com/paused\",\"title\":\"Author pause\",\"kind\":\"other\",\"quote\":\"pausing this for now\"},{\"url\":\"https://example.com/fork\",\"title\":\"Community fork\",\"kind\":\"other\",\"quote\":\"fixed XSS\"}],\"externalEvolutionEvents\":[{\"id\":\"research:fork:2025\",\"at\":\"2025-06-01T00:00:00Z\",\"year\":2025,\"kind\":\"fork\",\"label\":\"Community fork\",\"summary\":\"Community fork appears\",\"evidenceIds\":[\"https://example.com/fork\"],\"source\":\"research\"},{\"id\":\"research:security:2024\",\"at\":\"2024-11-01T00:00:00Z\",\"year\":2024,\"kind\":\"security\",\"label\":\"Security vulnerability discovered\",\"summary\":\"XSS advisory\",\"evidenceIds\":[\"https://example.com/cve\"],\"source\":\"research\"},{\"id\":\"research:rewrite:fake\",\"at\":\"2023-01-01T00:00:00Z\",\"year\":2023,\"kind\":\"rewrite\",\"label\":\"Invented rewrite\",\"summary\":\"should be dropped\",\"evidenceIds\":[\"https://example.com/nope\"],\"source\":\"research\"}]}"
+        }
+      ]
+    }
+  ],
+  "citations": ["https://example.com/paused", "https://example.com/fork"]
+}

@@ -1,0 +1,5 @@
+{
+  "id": "resp_card_evo_1",
+  "status": "completed",
+  "output_text": "{\"originallyIntended\":\"A Hono Todo API with planned OAuth.\",\"stoppedBecause\":\"Author paused after a new job.\",\"mostLikelyMissingFeature\":\"OAuth login\",\"architectureFrom\":\"Express\",\"architectureTo\":\"Hono\",\"completenessPercent\":33,\"completenessFormula\":\"N = round(100 * present / max(claimed + stubs_unmatched + unmerged, 1))\",\"completenessCounts\":{\"claimed\":5,\"present\":2,\"stubsUnmatched\":0,\"unmerged\":1},\"evidenceIds\":[\"todo:src/auth.js:1\"],\"confidence\":0.8,\"citations\":[{\"id\":\"todo:src/auth.js:1\",\"kind\":\"todo\",\"summary\":\"OAuth TODO\"}],\"evolutionSummary\":\"Express origin, Hono rewrite, then stall.\",\"revivalSummary\":\"Keep Hono and the OAuth branch; drop the GraphQL stub.\",\"revivalPreserve\":[{\"item\":\"Hono stack\",\"reason\":\"Architecture already moved off Express\",\"evidenceIds\":[\"commit:abc\"]}],\"revivalDiscard\":[{\"item\":\"Unfinished GraphQL\",\"reason\":\"Stub never wired\",\"evidenceIds\":[\"todo:src/auth.js:1\"]}]}"
+}
